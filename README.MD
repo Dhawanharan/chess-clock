@@ -25,7 +25,7 @@ This project is a standard React Native application. You will need the following
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [YOUR_REPO_URL]
+    git clone [https://github.com/Dhawanharan/chess-clock]
     cd your-project-directory
     ```
 2.  **Install Dependencies:**
